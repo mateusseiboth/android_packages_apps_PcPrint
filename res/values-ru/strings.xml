@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Принтеры и сканеры</string>
+    <string name="service_name">Принтеры в сети и по USB</string>
+    <string name="options_label">Параметры печати</string>
+
+    <!-- Sidebar and welcome -->
+    <string name="section_printers">Принтеры</string>
+    <string name="section_scanners">Сканеры</string>
+    <string name="sidebar_no_printers">Поиск принтеров</string>
+    <string name="sidebar_no_scanners">Поиск сканеров</string>
+    <string name="scanner_ready">Сканер</string>
+    <string name="welcome_searching">Поиск принтеров и сканеров</string>
+    <string name="welcome_searching_hint">Включите принтер и подключите его к этой сети или по USB. Его также можно добавить по адресу.</string>
+    <string name="welcome_choose">Выберите принтер или сканер</string>
+    <string name="welcome_choose_hint">Выберите устройство слева, чтобы увидеть его состояние, чернила и очередь печати или выполнить сканирование.</string>
+
+    <!-- Actions -->
+    <string name="action_add_printer">Добавить принтер</string>
+    <string name="action_refresh">Обновить</string>
+    <string name="action_more">Ещё</string>
+    <string name="action_test_page">Напечатать пробную страницу</string>
+    <string name="action_test_page_sending">Отправка пробной страницы</string>
+    <string name="action_web_page">Веб-страница принтера</string>
+    <string name="action_remove">Удалить</string>
+    <string name="action_trust">Доверять</string>
+    <string name="action_try_again">Повторить</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_cancel_job">Отменить задание</string>
+    <string name="action_close">Закрыть</string>
+    <string name="action_done">Готово</string>
+    <string name="action_find">Найти</string>
+    <string name="action_add">Добавить</string>
+    <string name="action_open">Открыть</string>
+    <string name="action_shortcuts">Горячие клавиши</string>
+    <string name="action_preview">Предпросмотр</string>
+    <string name="action_scan">Сканировать</string>
+    <string name="action_scan_more">Сканировать ещё страницу</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_share">Поделиться</string>
+    <string name="action_clear_pages">Сбросить страницы</string>
+    <string name="action_delete_page">Удалить страницу</string>
+    <string name="action_move_back">Переместить назад</string>
+    <string name="action_move_forward">Переместить вперёд</string>
+    <string name="action_rotate">Повернуть</string>
+    <string name="action_show_glass">Вернуться к стеклу</string>
+    <string name="shortcut_next_device">Следующий принтер или сканер</string>
+    <string name="shortcut_previous_device">Предыдущий принтер или сканер</string>
+
+    <!-- Printer states and problems -->
+    <string name="stat_status">Состояние</string>
+    <string name="state_offline">Не в сети</string>
+    <string name="wizard_step">Шаг %1$d из %2$d</string>
+    <string name="state_checking">Проверка</string>
+    <string name="state_idle">Готов</string>
+    <string name="state_printing">Печать</string>
+    <string name="state_stopped">Остановлен</string>
+    <string name="problem_media_empty">Закончилась бумага. Загрузите бумагу в лоток.</string>
+    <string name="problem_media_jam">Замятие бумаги. Откройте принтер и извлеките застрявшую бумагу.</string>
+    <string name="problem_media_low">Бумага заканчивается.</string>
+    <string name="problem_media_needed">Принтеру нужна бумага другого размера или типа.</string>
+    <string name="problem_toner_empty">Закончился тонер. Замените картридж.</string>
+    <string name="problem_toner_low">Тонер заканчивается.</string>
+    <string name="problem_ink_empty">Закончились чернила. Замените картридж.</string>
+    <string name="problem_ink_low">Чернила заканчиваются.</string>
+    <string name="problem_door_open">Открыта дверца или крышка. Закройте её.</string>
+    <string name="problem_output_full">Выходной лоток заполнен. Выньте страницы.</string>
+    <string name="problem_tray_missing">Отсутствует лоток для бумаги. Установите его на место.</string>
+    <string name="problem_offline">Принтер не в сети.</string>
+    <string name="problem_paused">Принтер приостановлен.</string>
+    <string name="problem_shutdown">Принтер выключается.</string>
+    <string name="problem_waste_full">Контейнер для отработанных чернил заполнен. Замените его.</string>
+    <string name="problem_other">Принтер сообщает о проблеме. Проверьте его экран.</string>
+    <string name="problem_not_accepting">Сейчас принтер не принимает новые задания.</string>
+
+    <!-- Device errors -->
+    <string name="error_unreachable">Нет ответа. Проверьте, что устройство включено и подключено.</string>
+    <string name="error_certificate">Этот принтер показывает другой сертификат безопасности. Доверяйте ему только в том случае, если вы изменили или сбросили принтер.</string>
+    <string name="error_refused">Принтер отклонил запрос.</string>
+    <string name="error_bad_answer">Принтер прислал ответ, который невозможно прочитать.</string>
+    <string name="error_cancel_job">Не удалось отменить задание.</string>
+    <string name="error_no_browser">Нет приложения, которое может открывать веб-страницы.</string>
+
+    <!-- Supplies, queue and features -->
+    <string name="section_supplies">Чернила и тонер</string>
+    <string name="supply_level">%1$d%%</string>
+    <string name="supply_low">Мало: %1$d%%</string>
+    <string name="supply_empty">Пусто</string>
+    <string name="supply_unknown">Уровень неизвестен</string>
+    <string name="section_queue">Очередь печати</string>
+    <string name="queue_empty">Нет ожидающих заданий</string>
+    <string name="job_untitled">Задание %1$d</string>
+    <string name="job_pending">Ожидает</string>
+    <string name="job_held">Приостановлено</string>
+    <string name="job_printing">Печатается</string>
+    <string name="job_stopped">Остановлено</string>
+    <string name="job_canceled">Отменено</string>
+    <string name="job_aborted">Сбой</string>
+    <string name="job_completed">Напечатано</string>
+    <string name="section_features">Возможности</string>
+    <string name="feature_connection">Подключение</string>
+    <string name="feature_color">Цвет</string>
+    <string name="feature_color_yes">Цветная и чёрно-белая печать</string>
+    <string name="feature_color_no">Чёрно-белая печать</string>
+    <string name="feature_duplex">Двусторонняя печать</string>
+    <string name="feature_duplex_yes">Да</string>
+    <string name="feature_duplex_no">Нет</string>
+    <string name="feature_paper">Размеры бумаги</string>
+    <string name="feature_formats">Документы</string>
+    <string name="feature_resolution">Разрешение</string>
+    <string name="feature_copies">Копий за раз</string>
+    <string name="feature_id">Идентификатор принтера</string>
+    <string name="format_pdf">PDF</string>
+    <string name="format_pwg">PWG raster</string>
+    <string name="format_urf">Apple raster</string>
+    <string name="connection_usb">USB</string>
+    <string name="connection_network">Сеть</string>
+    <string name="connection_network_secure">Сеть, шифрование</string>
+
+    <!-- Messages -->
+    <string name="message_test_page_sent">Пробная страница отправлена на %1$s.</string>
+    <string name="message_printer_added">Принтер добавлен: %1$s.</string>
+    <string name="message_printer_removed">Принтер удалён: %1$s.</string>
+    <string name="message_scan_saved">Сохранено в %1$s.</string>
+
+    <!-- Add, remove, trust, cancel -->
+    <string name="add_title">Добавить принтер</string>
+    <string name="add_hint">Введите адрес принтера, указанный на его экране или на его сетевой странице.</string>
+    <string name="add_address">Адрес</string>
+    <string name="add_checking">Поиск принтера</string>
+    <string name="add_error_address">Это не адрес принтера. Пример: 192.168.0.20 или ipp://printer.local/ipp/print</string>
+    <string name="add_error_no_printer">По этому адресу ни один принтер не ответил. Проверьте адрес и повторите попытку.</string>
+    <string name="remove_title">Удалить %1$s?</string>
+    <string name="remove_text">Его можно добавить снова по адресу.</string>
+    <string name="trust_title">Доверять новому сертификату %1$s?</string>
+    <string name="trust_text">Делайте это только в том случае, если вы сбросили или заменили принтер. В противном случае его может имитировать другое устройство.</string>
+    <string name="cancel_job_title">Отменить это задание?</string>
+    <string name="cancel_job_text">«%1$s» не будет напечатано на %2$s.</string>
+    <string name="clear_pages_text">Отсканированные страницы, которые не были сохранены, будут потеряны.</string>
+
+    <!-- Print jobs, in the system print screens -->
+    <string name="job_status_preparing">Подготовка</string>
+    <string name="job_status_sending">Отправка на принтер</string>
+    <string name="job_error_printer_gone">Принтер больше не доступен.</string>
+    <string name="job_error_no_document">Не удалось прочитать документ.</string>
+    <string name="job_error_format">Принтер не может печатать этот тип документов.</string>
+    <string name="job_error_not_accepting">Принтер не принимает задания. Проверьте его экран.</string>
+    <string name="job_error_busy">Принтер занят. Повторите попытку чуть позже.</string>
+    <string name="job_error_not_authorized">Принтер запрашивает вход, которого нет у этого приложения.</string>
+    <string name="job_error_refused">Принтер отклонил задание.</string>
+    <string name="job_error_connection">Соединение с принтером потеряно.</string>
+    <string name="job_error_aborted">Принтер остановил задание.</string>
+    <string name="job_error_other">Не удалось напечатать задание.</string>
+    <string name="options_quality">Качество печати</string>
+    <string name="quality_draft">Черновик</string>
+    <string name="quality_normal">Обычное</string>
+    <string name="quality_high">Высокое</string>
+
+    <!-- Test page -->
+    <string name="test_page_job_name">Пробная страница</string>
+    <string name="test_page_title">Пробная страница</string>
+    <string name="test_page_hint">Рамка, цвета и ступени серого должны выглядеть ровными и чёткими.</string>
+    <string name="test_page_printer">Принтер: %1$s</string>
+    <string name="test_page_model">Модель: %1$s</string>
+    <string name="test_page_paper">Бумага: %1$s</string>
+    <string name="test_page_date">Напечатано: %1$s</string>
+    <string name="test_page_system">Отправлено из LineageOS for PCs</string>
+    <string name="test_page_sample">%1$d pt: Съешь же ещё этих мягких французских булок, да выпей чаю. 0123456789</string>
+
+    <!-- Scanning -->
+    <string name="section_scan_settings">Параметры сканирования</string>
+    <string name="field_source">Источник</string>
+    <string name="field_color">Цвет</string>
+    <string name="field_resolution">Разрешение</string>
+    <string name="field_area">Область</string>
+    <string name="field_save_as">Сохранить как</string>
+    <string name="source_flatbed">Стекло</string>
+    <string name="source_feeder">Устройство подачи документов</string>
+    <string name="source_feeder_duplex">Устройство подачи документов, обе стороны</string>
+    <string name="color_color">Цветное</string>
+    <string name="color_gray">Оттенки серого</string>
+    <string name="color_black_white">Чёрно-белое</string>
+    <string name="resolution_dpi">%1$d dpi</string>
+    <string name="area_full">Всё стекло</string>
+    <string name="area_a4">A4</string>
+    <string name="area_letter">Letter</string>
+    <string name="area_a5">A5</string>
+    <string name="area_photo">Фото 10 x 15 см</string>
+    <string name="area_custom">Выбранная область</string>
+    <string name="save_pdf">PDF, все страницы в одном файле</string>
+    <string name="save_jpeg">JPEG, одно изображение на страницу</string>
+    <string name="save_png">PNG, одно изображение на страницу</string>
+    <string name="scan_feeder_empty_hint">Положите страницы в устройство подачи документов.</string>
+    <string name="scan_shortcut_hint">%1$s сканирует ещё одну страницу.</string>
+    <string name="glass_hint">Нажмите «Предпросмотр», чтобы увидеть, что лежит на стекле. Выделите перетаскиванием область для сканирования.</string>
+    <string name="page_of">Страница %1$d из %2$d</string>
+    <string name="pages_none">Страниц пока нет</string>
+    <string name="pages_hint">Отсканированные страницы появятся здесь. Щёлкните страницу правой кнопкой мыши, чтобы переместить, повернуть или удалить её.</string>
+    <string name="busy_connecting">Подключение к сканеру</string>
+    <string name="busy_preview">Создание предпросмотра</string>
+    <string name="busy_scanning">Сканирование</string>
+    <string name="busy_saving">Сохранение</string>
+    <string name="busy_sharing">Подготовка к отправке</string>
+    <string name="scan_error">Сканирование не завершено. Повторите попытку.</string>
+    <string name="scan_error_preview">Предпросмотр не завершён. Повторите попытку.</string>
+    <string name="scan_error_feeder_empty">Устройство подачи документов пусто. Положите в него страницы и повторите попытку.</string>
+    <string name="scan_error_save">Не удалось сохранить страницы.</string>
+
+    <!-- Printer drivers (CUPS in a Linux container) -->
+    <string name="action_add_driver_printer">Добавить принтер с драйвером</string>
+    <string name="action_back">Назад</string>
+    <string name="action_next">Далее</string>
+    <string name="action_cups_page">Открыть страницу CUPS</string>
+    <string name="action_install_drivers">Установить драйверы</string>
+    <string name="action_remove_drivers">Удалить драйверы</string>
+    <string name="drivers_title">Драйверы принтеров</string>
+    <string name="drivers_hint">Для принтеров, которые работают только с драйвером. Большинству принтеров он не нужен.</string>
+    <string name="drivers_absent_short">Не установлены</string>
+    <string name="drivers_absent_title">Драйверы не установлены</string>
+    <string name="drivers_absent_text">Установите их, если принтер не появляется или плохо печатает. Будет загружено около 1 ГБ.</string>
+    <string name="drivers_installing_short">Установка</string>
+    <string name="drivers_installing_title">Установка драйверов принтеров</string>
+    <string name="drivers_installing_hint">Это может занять несколько минут. Вы можете продолжать пользоваться компьютером.</string>
+    <string name="drivers_ready_short">Установлены</string>
+    <string name="drivers_ready_title">Драйверы установлены</string>
+    <string name="drivers_removing">Удаление драйверов</string>
+    <string name="drivers_space">Занято места</string>
+    <string name="drivers_not_running">Драйверы не запустились. Нажмите «Обновить», чтобы повторить попытку.</string>
+    <string name="drivers_queues_title">Принтеры с драйвером</string>
+    <string name="drivers_queues_empty">Принтеры пока не добавлены.</string>
+    <string name="drivers_step_download">Загрузка</string>
+    <string name="drivers_step_extract">Подготовка</string>
+    <string name="drivers_step_packages">Установка драйверов</string>
+    <string name="drivers_step_configure">Подготовка к печати</string>
+    <string name="drivers_error_no_linux">Драйверы принтеров требуют среды Linux, которой нет в этой системе.</string>
+    <string name="drivers_error_download">Не удалось загрузить. Проверьте подключение к интернету и повторите попытку.</string>
+    <string name="drivers_error_space">Недостаточно свободного места. Освободите место и повторите попытку.</string>
+    <string name="drivers_error_packages">Не удалось установить драйверы. Проверьте подключение к интернету и повторите попытку.</string>
+    <string name="drivers_error_start">Драйверы не запустились. Повторите попытку.</string>
+    <string name="drivers_error_list">Не удалось прочитать список драйверов. Повторите попытку.</string>
+    <string name="drivers_error_add">Не удалось добавить принтер. Попробуйте другой драйвер.</string>
+    <string name="drivers_error_address">Выберите принтер или введите его адрес.</string>
+    <string name="drivers_error_remove_queue">Не удалось удалить %1$s.</string>
+    <string name="install_drivers_title">Установить драйверы принтеров?</string>
+    <string name="install_drivers_text">Будет загружено и установлено около 1 ГБ. Позже их можно удалить.</string>
+    <string name="remove_drivers_title">Удалить драйверы принтеров?</string>
+    <string name="remove_drivers_text">Принтеры, которые их используют, тоже будут удалены.</string>
+    <string name="remove_queue_text">Его можно добавить снова в разделе «Драйверы принтеров».</string>
+    <string name="message_drivers_removing">Удаление драйверов принтеров.</string>
+    <string name="wizard_device_title">Какой принтер?</string>
+    <string name="wizard_device_hint">Выберите принтер или введите адрес сетевого принтера.</string>
+    <string name="wizard_looking">Поиск принтеров</string>
+    <string name="wizard_no_devices">Принтеры не найдены. Подключите принтер по USB или введите его адрес.</string>
+    <string name="wizard_address">Адрес сетевого принтера</string>
+    <string name="wizard_network_at">Сеть, %1$s</string>
+    <string name="wizard_driver_title">Какой драйвер?</string>
+    <string name="wizard_loading_drivers">Чтение списка драйверов</string>
+    <string name="wizard_search">Поиск по марке или модели</string>
+    <string name="wizard_suggested">Лучший вариант для этого принтера</string>
+    <string name="wizard_all_drivers">Все драйверы</string>
+    <string name="wizard_no_drivers">Подходящих драйверов нет. Попробуйте ввести только марку.</string>
+    <string name="wizard_name_title">Назовите принтер</string>
+    <string name="wizard_name_hint">Это имя будет отображаться на экране печати в каждом приложении.</string>
+    <string name="wizard_name">Имя</string>
+    <string name="wizard_driver_chosen">Драйвер: %1$s</string>
+    <string name="wizard_adding">Добавление принтера</string>
+
+    <plurals name="pages_count">
+        <item quantity="one">%1$d страница</item>
+        <item quantity="few">%1$d страницы</item>
+        <item quantity="many">%1$d страниц</item>
+        <item quantity="other">%1$d страницы</item>
+    </plurals>
+    <plurals name="jobs_count">
+        <item quantity="one">%1$d задание</item>
+        <item quantity="few">%1$d задания</item>
+        <item quantity="many">%1$d заданий</item>
+        <item quantity="other">%1$d задания</item>
+    </plurals>
+    <plurals name="job_pages_done">
+        <item quantity="one">Напечатана %1$d страница</item>
+        <item quantity="few">Напечатано %1$d страницы</item>
+        <item quantity="many">Напечатано %1$d страниц</item>
+        <item quantity="other">Напечатано %1$d страницы</item>
+    </plurals>
+    <plurals name="clear_pages_title">
+        <item quantity="one">Сбросить %1$d страницу?</item>
+        <item quantity="few">Сбросить %1$d страницы?</item>
+        <item quantity="many">Сбросить %1$d страниц?</item>
+        <item quantity="other">Сбросить %1$d страницы?</item>
+    </plurals>
+</resources>
