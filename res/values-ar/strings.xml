@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">الطابعات والماسحات الضوئية</string>
+    <string name="service_name">الطابعات على الشبكة وUSB</string>
+    <string name="options_label">خيارات الطباعة</string>
+
+    <!-- Sidebar and welcome -->
+    <string name="section_printers">الطابعات</string>
+    <string name="section_scanners">الماسحات الضوئية</string>
+    <string name="sidebar_no_printers">جارٍ البحث عن طابعات</string>
+    <string name="sidebar_no_scanners">جارٍ البحث عن ماسحات ضوئية</string>
+    <string name="scanner_ready">ماسح ضوئي</string>
+    <string name="welcome_searching">جارٍ البحث عن الطابعات والماسحات الضوئية</string>
+    <string name="welcome_searching_hint">شغّل الطابعة وصِلها بهذه الشبكة أو أوصلها عبر USB. يمكنك أيضاً إضافتها بعنوانها.</string>
+    <string name="welcome_choose">اختر طابعة أو ماسحاً ضوئياً</string>
+    <string name="welcome_choose_hint">اختر واحداً من اليسار للاطلاع على حالته والحبر وقائمة الانتظار، أو للمسح الضوئي.</string>
+
+    <!-- Actions -->
+    <string name="action_add_printer">إضافة طابعة</string>
+    <string name="action_refresh">تحديث</string>
+    <string name="action_more">المزيد</string>
+    <string name="action_test_page">طباعة صفحة اختبار</string>
+    <string name="action_test_page_sending">جارٍ إرسال صفحة الاختبار</string>
+    <string name="action_web_page">صفحة ويب الطابعة</string>
+    <string name="action_remove">إزالة</string>
+    <string name="action_trust">وثوق</string>
+    <string name="action_try_again">حاول مرة أخرى</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_cancel_job">إلغاء المهمة</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_done">تم</string>
+    <string name="action_find">بحث</string>
+    <string name="action_add">إضافة</string>
+    <string name="action_open">فتح</string>
+    <string name="action_shortcuts">اختصارات لوحة المفاتيح</string>
+    <string name="action_find_wsd">البحث عن ماسحات ضوئية أقدم على الشبكة</string>
+    <string name="action_preview">معاينة</string>
+    <string name="action_scan">مسح ضوئي</string>
+    <string name="action_scan_more">مسح صفحة أخرى</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_clear_pages">تجاهل الصفحات</string>
+    <string name="action_delete_page">حذف الصفحة</string>
+    <string name="action_move_back">نقل للخلف</string>
+    <string name="action_move_forward">نقل للأمام</string>
+    <string name="action_rotate">تدوير</string>
+    <string name="action_show_glass">العودة إلى الزجاج</string>
+    <string name="shortcut_next_device">الطابعة أو الماسح الضوئي التالي</string>
+    <string name="shortcut_previous_device">الطابعة أو الماسح الضوئي السابق</string>
+
+    <!-- Printer states and problems -->
+    <string name="stat_status">الحالة</string>
+    <string name="state_offline">غير متصل</string>
+    <string name="wizard_step">الخطوة %1$d من %2$d</string>
+    <string name="state_checking">جارٍ التحقق</string>
+    <string name="state_idle">جاهز</string>
+    <string name="state_printing">جارٍ الطباعة</string>
+    <string name="state_stopped">متوقف</string>
+    <string name="problem_media_empty">نفد الورق. ضع ورقاً في الدرج.</string>
+    <string name="problem_media_jam">انحشار ورق. افتح الطابعة وأزل الورق العالق.</string>
+    <string name="problem_media_low">الورق على وشك النفاد.</string>
+    <string name="problem_media_needed">تحتاج الطابعة إلى ورق بمقاس أو نوع آخر.</string>
+    <string name="problem_toner_empty">نفد مسحوق الحبر. استبدل الخرطوشة.</string>
+    <string name="problem_toner_low">مسحوق الحبر منخفض.</string>
+    <string name="problem_ink_empty">نفد الحبر. استبدل الخرطوشة.</string>
+    <string name="problem_ink_low">الحبر منخفض.</string>
+    <string name="problem_door_open">باب أو غطاء مفتوح. أغلقه.</string>
+    <string name="problem_output_full">درج الإخراج ممتلئ. أخرج الصفحات.</string>
+    <string name="problem_tray_missing">درج الورق مفقود. أعده إلى مكانه.</string>
+    <string name="problem_offline">الطابعة غير متصلة.</string>
+    <string name="problem_paused">الطابعة متوقفة مؤقتاً.</string>
+    <string name="problem_shutdown">الطابعة قيد إيقاف التشغيل.</string>
+    <string name="problem_waste_full">صندوق نفايات الحبر ممتلئ. استبدله.</string>
+    <string name="problem_other">تُبلِغ الطابعة عن مشكلة. تحقق من شاشتها.</string>
+    <string name="problem_not_accepting">لا تقبل الطابعة مهام جديدة الآن.</string>
+
+    <!-- Device errors -->
+    <string name="error_unreachable">لا يوجد رد. تحقق من أنها قيد التشغيل ومتصلة.</string>
+    <string name="error_certificate">تُظهر هذه الطابعة شهادة أمان مختلفة. ثق بها فقط إذا غيّرت الطابعة أو أعدت ضبطها.</string>
+    <string name="error_refused">رفضت الطابعة الطلب.</string>
+    <string name="error_bad_answer">أرسلت الطابعة رداً لا يمكن قراءته.</string>
+    <string name="error_cancel_job">تعذّر إلغاء المهمة.</string>
+    <string name="error_no_browser">لا يوجد تطبيق يمكنه فتح صفحات الويب.</string>
+
+    <!-- Supplies, queue and features -->
+    <string name="section_supplies">الحبر ومسحوق الحبر</string>
+    <string name="supply_level">%1$d%%</string>
+    <string name="supply_low">منخفض، %1$d%%</string>
+    <string name="supply_empty">فارغ</string>
+    <string name="supply_unknown">المستوى غير معروف</string>
+    <string name="section_queue">قائمة انتظار الطباعة</string>
+    <string name="queue_empty">لا توجد مهام منتظرة</string>
+    <string name="job_untitled">المهمة %1$d</string>
+    <string name="job_pending">في الانتظار</string>
+    <string name="job_held">معلّقة</string>
+    <string name="job_printing">جارٍ الطباعة</string>
+    <string name="job_stopped">متوقفة</string>
+    <string name="job_canceled">ملغاة</string>
+    <string name="job_aborted">فشلت</string>
+    <string name="job_completed">تمت الطباعة</string>
+    <string name="section_features">ما يمكنها فعله</string>
+    <string name="feature_connection">الاتصال</string>
+    <string name="feature_color">الألوان</string>
+    <string name="feature_color_yes">ملوّن وأبيض وأسود</string>
+    <string name="feature_color_no">أبيض وأسود</string>
+    <string name="feature_duplex">مزدوج الوجهين</string>
+    <string name="feature_duplex_yes">نعم</string>
+    <string name="feature_duplex_no">لا</string>
+    <string name="feature_paper">أحجام الورق</string>
+    <string name="feature_formats">المستندات</string>
+    <string name="feature_resolution">الدقة</string>
+    <string name="feature_copies">النسخ في آنٍ واحد</string>
+    <string name="feature_id">معرّف الطابعة</string>
+    <string name="format_pdf">PDF</string>
+    <string name="format_pwg">PWG raster</string>
+    <string name="format_urf">Apple raster</string>
+    <string name="connection_usb">USB</string>
+    <string name="connection_network">الشبكة</string>
+    <string name="connection_network_secure">الشبكة، مشفر</string>
+
+    <!-- Messages -->
+    <string name="message_test_page_sent">تم إرسال صفحة الاختبار إلى %1$s.</string>
+    <string name="message_printer_added">تمت إضافة %1$s.</string>
+    <string name="message_printer_removed">تمت إزالة %1$s.</string>
+    <string name="message_scan_saved">تم الحفظ في %1$s.</string>
+
+    <!-- Add, remove, trust, cancel -->
+    <string name="add_title">إضافة طابعة</string>
+    <string name="add_hint">اكتب عنوان الطابعة، كما يظهر على شاشتها أو صفحة شبكتها.</string>
+    <string name="add_address">العنوان</string>
+    <string name="add_checking">جارٍ البحث عن الطابعة</string>
+    <string name="add_error_address">هذا ليس عنوان طابعة. مثال: 192.168.0.20 أو ipp://printer.local/ipp/print</string>
+    <string name="add_error_no_printer">لم ترد أي طابعة على هذا العنوان. تحقق منه وحاول مرة أخرى.</string>
+    <string name="remove_title">إزالة %1$s؟</string>
+    <string name="remove_text">يمكنك إضافتها مرة أخرى بعنوانها.</string>
+    <string name="trust_title">الوثوق بالشهادة الجديدة لـ %1$s؟</string>
+    <string name="trust_text">افعل هذا فقط إذا أعدت ضبط الطابعة أو استبدلتها. وإلا فقد ينتحل جهاز آخر صفتها.</string>
+    <string name="cancel_job_title">إلغاء هذه المهمة؟</string>
+    <string name="cancel_job_text">لن تُطبع %1$s على %2$s.</string>
+    <string name="clear_pages_text">ستُفقد الصفحات الممسوحة ضوئياً التي لم تُحفظ.</string>
+
+    <!-- Print jobs, in the system print screens -->
+    <string name="job_status_preparing">جارٍ التحضير</string>
+    <string name="job_status_sending">جارٍ الإرسال إلى الطابعة</string>
+    <string name="job_error_printer_gone">الطابعة لم تعد متاحة.</string>
+    <string name="job_error_no_document">تعذّر قراءة المستند.</string>
+    <string name="job_error_format">لا يمكن للطابعة طباعة هذا النوع من المستندات.</string>
+    <string name="job_error_not_accepting">لا تقبل الطابعة مهام. تحقق من شاشتها.</string>
+    <string name="job_error_busy">الطابعة مشغولة. حاول مرة أخرى بعد قليل.</string>
+    <string name="job_error_not_authorized">تطلب الطابعة تسجيل دخول لا يملكه هذا التطبيق.</string>
+    <string name="job_error_refused">رفضت الطابعة المهمة.</string>
+    <string name="job_error_connection">فُقد الاتصال بالطابعة.</string>
+    <string name="job_error_aborted">أوقفت الطابعة المهمة.</string>
+    <string name="job_error_other">تعذّر طباعة المهمة.</string>
+    <string name="options_quality">جودة الطباعة</string>
+    <string name="quality_draft">مسودة</string>
+    <string name="quality_normal">عادي</string>
+    <string name="quality_high">عالية</string>
+
+    <!-- Test page -->
+    <string name="test_page_job_name">صفحة اختبار</string>
+    <string name="test_page_title">صفحة اختبار</string>
+    <string name="test_page_hint">يجب أن يبدو الإطار والألوان وتدرجات الرمادي متساوية وحادة.</string>
+    <string name="test_page_printer">الطابعة: %1$s</string>
+    <string name="test_page_model">الطراز: %1$s</string>
+    <string name="test_page_paper">الورق: %1$s</string>
+    <string name="test_page_date">تاريخ الطباعة: %1$s</string>
+    <string name="test_page_system">أُرسلت بواسطة LineageOS لأجهزة الحاسوب</string>
+    <string name="test_page_sample">%1$d نقطة: The quick brown fox jumps over the lazy dog. 0123456789</string>
+
+    <!-- Scanning -->
+    <string name="section_scan_settings">إعدادات المسح الضوئي</string>
+    <string name="field_source">المصدر</string>
+    <string name="field_color">الألوان</string>
+    <string name="field_resolution">الدقة</string>
+    <string name="field_area">المنطقة</string>
+    <string name="field_save_as">حفظ باسم</string>
+    <string name="field_save_in">حفظ في</string>
+    <string name="source_flatbed">الزجاج</string>
+    <string name="source_feeder">مغذّي المستندات</string>
+    <string name="source_feeder_duplex">مغذّي المستندات، كلا الوجهين</string>
+    <string name="color_color">ملوّن</string>
+    <string name="color_gray">رمادي</string>
+    <string name="color_black_white">أبيض وأسود</string>
+    <string name="resolution_dpi">%1$d نقطة لكل بوصة</string>
+    <string name="area_full">الزجاج بالكامل</string>
+    <string name="area_a4">A4</string>
+    <string name="area_letter">Letter</string>
+    <string name="area_a5">A5</string>
+    <string name="area_photo">صورة 10 × 15 سم</string>
+    <string name="area_custom">منطقة محددة</string>
+    <string name="save_pdf">PDF، جميع الصفحات في ملف واحد</string>
+    <string name="save_jpeg">JPEG، صورة واحدة لكل صفحة</string>
+    <string name="save_png">PNG، صورة واحدة لكل صفحة</string>
+    <string name="folder_scans">مجلد Scans في المستندات أو الصور</string>
+    <string name="folder_downloads">التنزيلات</string>
+    <string name="scan_feeder_empty_hint">ضع الصفحات في مغذّي المستندات.</string>
+    <string name="scan_shortcut_hint">يمسح %1$s صفحة إضافية.</string>
+    <string name="glass_hint">عاين لترى ما على الزجاج. اسحب لتحديد المنطقة المراد مسحها.</string>
+    <string name="page_of">الصفحة %1$d من %2$d</string>
+    <string name="pages_none">لا توجد صفحات بعد</string>
+    <string name="pages_hint">تظهر الصفحات الممسوحة ضوئياً هنا. انقر بزر الماوس الأيمن على صفحة لنقلها أو تدويرها أو حذفها.</string>
+    <string name="busy_connecting">جارٍ الاتصال بالماسح الضوئي</string>
+    <string name="busy_preview">جارٍ إنشاء معاينة</string>
+    <string name="busy_scanning">جارٍ المسح الضوئي</string>
+    <string name="busy_saving">جارٍ الحفظ</string>
+    <string name="busy_sharing">جارٍ التحضير للمشاركة</string>
+    <string name="scan_error">لم يكتمل المسح الضوئي. حاول مرة أخرى.</string>
+    <string name="scan_error_preview">لم تكتمل المعاينة. حاول مرة أخرى.</string>
+    <string name="scan_error_feeder_empty">مغذّي المستندات فارغ. ضع الصفحات فيه وحاول مرة أخرى.</string>
+    <string name="scan_error_save">تعذّر حفظ الصفحات.</string>
+
+    <!-- Printer drivers (CUPS in a Linux container) -->
+    <string name="action_add_driver_printer">إضافة طابعة بتعريف</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_next">التالي</string>
+    <string name="action_cups_page">فتح صفحة CUPS</string>
+    <string name="action_install_drivers">تثبيت التعريفات</string>
+    <string name="action_remove_drivers">إزالة التعريفات</string>
+    <string name="drivers_title">تعريفات الطابعة</string>
+    <string name="drivers_hint">للطابعات التي تعمل بتعريف فقط. معظم الطابعات لا تحتاج إلى تعريف.</string>
+    <string name="drivers_absent_short">غير مثبّتة</string>
+    <string name="drivers_absent_title">التعريفات غير مثبّتة</string>
+    <string name="drivers_absent_text">ثبّتها إذا لم تظهر طابعتك أو لم تطبع جيداً. سيتم تنزيل حوالي 1 جيجابايت.</string>
+    <string name="drivers_installing_short">جارٍ التثبيت</string>
+    <string name="drivers_installing_title">جارٍ تثبيت تعريفات الطابعة</string>
+    <string name="drivers_installing_hint">قد يستغرق هذا عدة دقائق. يمكنك الاستمرار في استخدام الحاسوب.</string>
+    <string name="drivers_ready_short">مثبّتة</string>
+    <string name="drivers_ready_title">تم تثبيت التعريفات</string>
+    <string name="drivers_removing">جارٍ إزالة التعريفات</string>
+    <string name="drivers_space">المساحة المستخدمة</string>
+    <string name="drivers_not_running">لم تبدأ التعريفات. اختر تحديث للمحاولة مرة أخرى.</string>
+    <string name="drivers_queues_title">الطابعات ذات التعريف</string>
+    <string name="drivers_queues_empty">لم تُضف أي طابعة بعد.</string>
+    <string name="drivers_step_download">جارٍ التنزيل</string>
+    <string name="drivers_step_extract">جارٍ التحضير</string>
+    <string name="drivers_step_packages">جارٍ تثبيت التعريفات</string>
+    <string name="drivers_step_configure">جارٍ الاستعداد للطباعة</string>
+    <string name="drivers_error_no_linux">تحتاج تعريفات الطابعة إلى بيئة Linux، وهو ما لا يملكه هذا النظام.</string>
+    <string name="drivers_error_download">فشل التنزيل. تحقق من اتصال الإنترنت وحاول مرة أخرى.</string>
+    <string name="drivers_error_space">لا توجد مساحة فارغة كافية. فرّغ بعض المساحة وحاول مرة أخرى.</string>
+    <string name="drivers_error_packages">تعذّر تثبيت التعريفات. تحقق من اتصال الإنترنت وحاول مرة أخرى.</string>
+    <string name="drivers_error_start">لم تبدأ التعريفات. حاول مرة أخرى.</string>
+    <string name="drivers_error_list">تعذّر قراءة قائمة التعريفات. حاول مرة أخرى.</string>
+    <string name="drivers_error_add">تعذّر إضافة الطابعة. جرّب تعريفاً آخر.</string>
+    <string name="drivers_error_address">اختر طابعة أو اكتب عنوانها.</string>
+    <string name="drivers_error_remove_queue">تعذّر إزالة %1$s.</string>
+    <string name="install_drivers_title">تثبيت تعريفات الطابعة؟</string>
+    <string name="install_drivers_text">سيتم تنزيل وتثبيت حوالي 1 جيجابايت. يمكنك إزالتها لاحقاً.</string>
+    <string name="remove_drivers_title">إزالة تعريفات الطابعة؟</string>
+    <string name="remove_drivers_text">ستُزال الطابعات التي تستخدمها أيضاً.</string>
+    <string name="remove_queue_text">يمكنك إضافتها مرة أخرى في تعريفات الطابعة.</string>
+    <string name="message_drivers_removing">جارٍ إزالة تعريفات الطابعة.</string>
+    <string name="wizard_device_title">أي طابعة؟</string>
+    <string name="wizard_device_hint">اختر الطابعة، أو اكتب عنوان طابعة شبكة.</string>
+    <string name="wizard_looking">جارٍ البحث عن طابعات</string>
+    <string name="wizard_no_devices">لم يُعثر على أي طابعة. أوصلها عبر USB أو اكتب عنوانها.</string>
+    <string name="wizard_address">عنوان طابعة الشبكة</string>
+    <string name="wizard_network_at">الشبكة، %1$s</string>
+    <string name="wizard_driver_title">أي تعريف؟</string>
+    <string name="wizard_loading_drivers">جارٍ قراءة قائمة التعريفات</string>
+    <string name="wizard_search">ابحث حسب العلامة التجارية أو الطراز</string>
+    <string name="wizard_suggested">الأفضل لهذه الطابعة</string>
+    <string name="wizard_all_drivers">جميع التعريفات</string>
+    <string name="wizard_no_drivers">لا يوجد تعريف مطابق. جرّب العلامة التجارية فقط.</string>
+    <string name="wizard_name_title">سمِّ الطابعة</string>
+    <string name="wizard_name_hint">يظهر هذا الاسم في شاشة الطباعة لكل تطبيق.</string>
+    <string name="wizard_name">الاسم</string>
+    <string name="wizard_driver_chosen">التعريف: %1$s</string>
+    <string name="wizard_adding">جارٍ إضافة الطابعة</string>
+
+    <!-- Printer sharing. -->
+    <string name="section_sharing">المشاركة</string>
+    <string name="share_printer">مشاركة هذه الطابعة</string>
+    <string name="share_printer_off">اسمح للهواتف والأجهزة اللوحية والحواسيب الأخرى على هذه الشبكة بالطباعة هنا.</string>
+    <string name="share_printer_on">تراها الأجهزة على هذه الشبكة باسم %1$s.</string>
+    <string name="share_ask">اسأل قبل أن يطبع جهاز جديد</string>
+    <string name="share_ask_hint">تنتظر الطباعة الأولى من كل جهاز حتى تسمح بها.</string>
+    <string name="share_device_allowed">يمكنه الطباعة</string>
+    <string name="share_device_blocked">محظور</string>
+    <string name="action_forget_device">نسيان هذا الجهاز</string>
+    <string name="share_error">لم تبدأ المشاركة. أوقف تشغيلها وأعد تشغيلها.</string>
+    <string name="channel_sharing">مشاركة الطابعة</string>
+    <string name="channel_print_requests">طلبات الطباعة</string>
+    <string name="notification_sharing_title">مشاركة الطابعات</string>
+    <string name="notification_sharing_text">يمكن للأجهزة على هذه الشبكة الطباعة على %1$s.</string>
+    <string name="notification_sharing_waiting">تظهر الطابعات المشتركة عند اتصالها.</string>
+    <string name="notification_request_title">الطباعة من %1$s؟</string>
+    <string name="notification_request_text">يريد %1$s الطباعة على %2$s.</string>
+    <string name="action_allow">سماح</string>
+    <string name="action_block">حظر</string>
+
+    <plurals name="pages_count">
+        <item quantity="one">%1$d صفحة</item>
+        <item quantity="other">%1$d صفحات</item>
+    </plurals>
+    <plurals name="jobs_count">
+        <item quantity="one">%1$d مهمة</item>
+        <item quantity="other">%1$d مهام</item>
+    </plurals>
+    <plurals name="job_pages_done">
+        <item quantity="one">تمت طباعة %1$d صفحة</item>
+        <item quantity="other">تمت طباعة %1$d صفحات</item>
+    </plurals>
+    <plurals name="clear_pages_title">
+        <item quantity="one">تجاهل %1$d صفحة؟</item>
+        <item quantity="other">تجاهل %1$d صفحات؟</item>
+    </plurals>
+</resources>
